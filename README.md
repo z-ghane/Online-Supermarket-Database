@@ -19,7 +19,7 @@
 Analysis Points:
 
 
-###Sales Performance
+### Sales Performance
 
 - Total sales revenue over different time periods (daily, weekly, monthly, quarterly).
 
@@ -30,7 +30,7 @@ Analysis Points:
 - Performance comparison of different stores.
 
 
-###Customer Behavior
+### Customer Behavior
 
 - Customer demographics and their purchasing patterns.
 
@@ -41,7 +41,7 @@ Analysis Points:
 - Identifying loyal customers and high-value customers.
 
 
-###Inventory Management
+### Inventory Management
 
 - Stock turnover rates and inventory levels.
 
@@ -53,7 +53,7 @@ Analysis Points:
 
 
 
-###Promotions and Discounts
+### Promotions and Discounts
 
 - Measuring the ROI of promotional activities.
 
@@ -62,7 +62,7 @@ Analysis Points:
 ROI = ( Net Profit from Promotion / Total Cost of Promotion ) × 100
 
 
-###Geographical Analysis
+### Geographical Analysis
 
 - Sales performance by different geographical locations.
 
